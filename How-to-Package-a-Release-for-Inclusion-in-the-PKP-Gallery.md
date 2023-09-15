@@ -1,4 +1,4 @@
-``Creating a release of the gopher theme involves two things: 
+Creating a release of the gopher theme involves two things: 
 1) Creating a release in the [OJS Gopher Theme](https://github.com/UMNLibraries/ojs-gopher-theme) repository. This is accomplished under Releases -> Draft a new release. Just use the main branch for the release. The other important piece is the downloadable tarball. You need to add a downloadable tar.gz file under Assets. Follow the directions below to create the file. 
 2) Updating the plugins.xml file in the [Plugin Gallery](https://github.com/johnbarneson/plugin-gallery) repository. This is a fork of the main plugins.xml file at PKP that tracks the entire plugin gallery for PKP software. You create a pull request from the forked repo against the main repo and your release information is updated to the XML file.
 
