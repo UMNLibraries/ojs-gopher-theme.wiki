@@ -10,4 +10,28 @@ Creating a release of the gopher theme involves two things:
 4. Get a MD5 checksum of the above tar.gz file for inclusion in the plugins.xml file. `md5 gopher-1_0_2-0.tar.gz`
 
 ## From the Plugin Gallery Repository
-[Fork of the Plugin Gallery](https://github.com/johnbarneson/plugin-gallery/tree/main)
+1. From the [Plugin Gallery](https://github.com/johnbarneson/plugin-gallery/tree/main) repository open the plugins.xml file for editing.
+2. Search for 'gopher' and you'll see the plugin release section. Add a new release at the end of the xml segment in the following format:
+    ` <release date="2023-09-12" version="1.0.2.0" md5="41f93371abfe5816bf949c9e852dc4ab">`
+	`<package>https://github.com/UMNLibraries/ojs-gopher-theme/releases/download/1_0_2-0/gopher-1_0_2-0.tar.gz</package>`
+	`<compatibility application="ojs2">`
+	        `<version>3.3.0.0</version>`
+	        `<version>3.3.0.1</version>`
+	        `<version>3.3.0.2</version>`
+		`<version>3.3.0.3</version>`
+		`<version>3.3.0.4</version>`
+		`<version>3.3.0.5</version>`
+		`<version>3.3.0.6</version>`
+		`<version>3.3.0.7</version>`
+		`<version>3.3.0.8</version>`
+		`<version>3.3.0.9</version>`
+		`<version>3.3.0.10</version>`
+		`<version>3.3.0.11</version>`
+		`<version>3.3.0.12</version>`
+		`<version>3.3.0.13</version>`
+		`<version>3.3.0.14</version>`
+		`<version>3.3.0.15</version>`
+	`</compatibility>`
+	`<description locale="en">Template and language fixes in locale.po.</description>`
+	`<description locale="en_US">Template and language fixes in locale.po.</description>`
+     `</release>`
