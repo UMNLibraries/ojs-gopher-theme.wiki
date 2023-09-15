@@ -1,4 +1,4 @@
-Creating a release of the gopher theme involves two things: 
+``Creating a release of the gopher theme involves two things: 
 1) Creating a release in the [OJS Gopher Theme](https://github.com/UMNLibraries/ojs-gopher-theme) repository. This is accomplished under Releases -> Draft a new release. Just use the main branch for the release. The other important piece is the downloadable tarball. You need to add a downloadable tar.gz file under Assets. Follow the directions below to create the file. 
 2) Updating the plugins.xml file in the [Plugin Gallery](https://github.com/johnbarneson/plugin-gallery) repository. This is a fork of the main plugins.xml file at PKP that tracks the entire plugin gallery for PKP software. You create a pull request from the forked repo against the main repo and your release information is updated to the XML file.
 
@@ -35,3 +35,7 @@ Creating a release of the gopher theme involves two things:
 	`<description locale="en">Template and language fixes in locale.po.</description>`
 	`<description locale="en_US">Template and language fixes in locale.po.</description>`
      `</release>`
+3. Once you have the release XML finished then commit your changes.
+4. Now create a pull request against the main branch from your forked branch.
+5. This will trigger automated testing on the main repository. If these tests pass then PKP will merge the pull request.
+6. The gtar utility seems to work best, especially on Macs. It's important not to commit Mac resource fork files like .DS_Store into the forked repository. 
